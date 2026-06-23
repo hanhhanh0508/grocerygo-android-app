@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229555776251",
+    "project_id": "grocerygo-ccde0",
+    "storage_bucket": "grocerygo-ccde0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229555776251:android:bbf0bf296e012cc2529e5e",
+        "android_client_info": {
+          "package_name": "com.example.grocerygo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2j_Z-f2IgeWsdYvND24cA5nNThE-hSJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
